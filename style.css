@@ -1,0 +1,49 @@
+*{
+  padding: 0%;
+}
+body{
+  background-color: #131416;
+  margin: auto;
+  padding: auto;
+  height: auto;
+  width: auto;
+  border: 2px;
+  border-radius:10px;
+}
+.display-area{
+  height: 40%;
+}
+.button-area{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+  padding: 5%;
+  margin: 2px;
+  border: 1px ;
+
+}
+.btn{
+  padding: 25px ;
+  border: 1px;
+  border-radius: 20px;
+  font-size: xx-large;
+  font-weight: bold;
+  background-color: #222529;
+  color: #2d60b1;
+}
+#zero{
+  grid-column: span 2;
+}
+#equal{
+  grid-row: span 2;
+}
+[class="btn grey"]{
+  background-color: rgb(88, 87, 87); 
+  color: #b2b2b3d6;
+ 
+}
+[class="btn blue"]{
+  background-color: #2054a8;
+  color: rgba(255, 255, 255, 0.5); 
+ 
+}
